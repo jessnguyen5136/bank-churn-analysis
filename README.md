@@ -1,7 +1,7 @@
 # Bank Customer Churn Analysis
 
 **Tools:** SQL (DuckDB) · Python (pandas, matplotlib) · Tableau
-**Dashboard:** [Tableau Public link](#) · **Notebook:** [`notebooks/churn_analysis.ipynb`](notebooks/churn_analysis.ipynb) · **SQL:** [`sql/analysis.sql`](sql/analysis.sql)
+**Dashboard:** [Tableau Public link](https://public.tableau.com/app/profile/jess.nguyen8010/viz/BankCustomerChurnOverview_17962040054400/Dashboard1) · **Notebook:** [`notebooks/churn_analysis.ipynb`](notebooks/churn_analysis.ipynb) · **SQL:** [`sql/analysis.sql`](sql/analysis.sql)
 
 ## Business problem
 A European retail bank loses about one in five customers. Management needs to know **who leaves, what they take with them, and which customers a retention programme should target first.**
@@ -17,6 +17,8 @@ A European retail bank loses about one in five customers. Management needs to kn
 5. **Inactive customers churn almost twice as often** as active ones (26.9% vs 14.3%).
 
 ![Churn drivers](images/churn_drivers.png)
+
+![Dashboard](images/Dashboard%20Bank%20Churn.png)
 
 ## Retention segments
 A simple rule set the business can apply without a model:
